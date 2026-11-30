@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0054-spiral-matrix) |
 | [0088-merge-sorted-array](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0088-merge-sorted-array) |
 | [0119-pascals-triangle-ii](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0119-pascals-triangle-ii) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0048-rotate-image) |
 | [0189-rotate-array](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0268-missing-number) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -157,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0054-spiral-matrix) |
 | [0130-surrounded-regions](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0200-number-of-islands) |
