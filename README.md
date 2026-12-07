@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0200-number-of-islands) |
 | [0217-contains-duplicate](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0229-majority-element-ii) |
 | [0239-sliding-window-maximum](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0239-sliding-window-maximum) |
 | [0268-missing-number](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0283-move-zeroes) |
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0139-word-break](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0139-word-break) |
 | [0217-contains-duplicate](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0268-missing-number) |
 | [0697-degree-of-an-array](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0697-degree-of-an-array) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0015-3sum) |
 | [0088-merge-sorted-array](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0268-missing-number) |
 ## Longest Common Subsequence
 |  |
@@ -232,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0229-majority-element-ii](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0229-majority-element-ii) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 ## Bit Manipulation
 |  |
@@ -242,4 +246,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0054-spiral-matrix) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0229-majority-element-ii](https://github.com/sonali787/https-github.com-sonali787-leetcode/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
